@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виды спорта</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Виды спорта</h1>
+    </header>
+
+    <main>
+         
+        <section class="sport-card">
+            <h2>Футбол</h2>
+            <p>Футбол — самая популярная командная игра в мире. Цель игры — забить мяч в ворота противника ногами или другими частями тела (кроме рук).</p>
+            <div class="images">
+                <img src="wUaPN9Vj_n7vXmoWoTdbnxYnEI2Y7BUAAv_pswD0JqqtMewNDQY5nf0NrxT9BM3Z4cZjIAyE_JNGHoUB_4gL8fxF.jpg"
+                <img src="w1ASoFJpFczORQUj78Y_4ylaupXdtXzv0gLm9X922mGdZ17-NQ54rgXZ8A1r9u8WLUQYsLcgxyv6CpvUINUnVFI1.jpg"
+            </div>
+        </section>
+
+        <section class="sport-card">
+            <h2>Баскетбол</h2>
+            <p>Баскетбол — игра, в которой мяч забрасывают руками в корзину (кольцо) соперника. Требует высокой прыгучести и координации.</p>
+            <div class="images">
+                <img src="NfdQn1Wfzvo59YNmoPdcjsXOr_CcGOnUqDtZ2pVquiIfxsTexHCT2eMIulDkeM3IkBbYUV_4Jpm8mAyp1Dmm7B8T.jpg"
+                <img src="11_67.jpg"
+            </div>
+        </section>
+
+        <section class="sport-card">
+            <h2>Теннис</h2>
+            <p>Теннис — вид спорта, в котором два игрока или две команды соревнуются, используя ракетки для удара по мячу через сетку.</p>
+            <div class="images">
+                <img src="mirra-andreeva_17760036491582088479.jpg"
+                <img src="1180x665.jpg"
+            </div>
+        </section>
+
+    <hr>
+    <section class="screenshots">
+        <h3>Скриншоты процесса разработки</h3>
+        <div class="screenshot-container">
+        </div>
+        <p>Первоночальный вид</p>
+        <img scr="infaq1">
+    </div>
+    <div>
+        <p>Текущий вид</p>
+        <img scr="infaq2">
+    </div>
+    </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Мой спортивный сайт</p>
+    </footer>
+
+</body>
+</html>
+ 
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 0;
+}
+
+.sport-card {
+    background: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.images {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.images img {
+    width: 48%;
+    border-radius: 8px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.screenshots {
+    margin-top: 40px;
+    padding: 20px;
+    background: #e1e8ed;
+    border-radius: 10px;
+}
+
+.screenshot-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.screenshot-container img {
+    border: 2px dashed #7f8c8d;
+    max-width: 100%;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.9em;
+    color: #7f8c8d;
+}
+```
+
+
